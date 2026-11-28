@@ -278,6 +278,8 @@ and espadonne
 
 [flang](https://github.com/flang-compiler/flang): flang (also known as "Classic Flang") is an out-of-tree Fortran compiler targeting LLVM. It is an open-sourced version of pgfortran, a commercial Fortran compiler from PGI/NVIDIA
 
+[flang-releases](https://github.com/miinso/flang-releases): Flang (LLVM Fortran compiler) binaries with wasm32 cross-compilation support, by Minseo Park. Platforms (target/host) are x86_64-unknown-linux-gnu	/ Linux x86_64, aarch64-unknown-linux-gnu	/ Linux ARM64, x86_64-apple-darwin / macOS x86_64, arm64-apple-darwin	/ macOS ARM64, x86_64-pc-windows-msvc	/ Windows x86_64.
+
 [flang-wasm](https://github.com/r-wasm/flang-wasm): contains tools to build a patched version of LLVM's flang-new compiler that can be used to compile Fortran sources for WebAssembly. A pre-built Fortran runtime library is also built for WebAssembly using Emscripten.
 
 [For2Wasm](https://github.com/YutingShang/For2Wasm): Fortran to WebAssembly Compiler, by Yuting Shang
