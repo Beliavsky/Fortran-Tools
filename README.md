@@ -555,6 +555,8 @@ ajayrm04 and Vijesh Shetty. It catches bugs that compilers silently accept but c
 
 [fortran-namelist](https://github.com/sajinh/fortran-namelist): Ruby library to manipulate Fortran namelists, by Saji Hameed
 
+[fortranread](https://github.com/k-sriram/fortranread): Python library for reproducing Fortran input operations, by Sriram Krishna. Each read combines an input source, explicit Fortran destination types and the state of a file connection. The library preserves the resulting values, destination state, record consumption and I/O conditions.
+
 [fortran-unix](https://github.com/interkosmos/fortran-unix): Fortran 2008 ISO C binding interfaces to selected POSIX and SysV types, functions, and routines on 64-bit Unix-like operating systems, by interkosmos
 
 [fpydemo](https://github.com/banskt/fpydemo): demonstration of packaging a command line tool written in Python and Fortran, by Saikat Banerjee
