@@ -435,6 +435,9 @@ and espadonne
 
 [fortran-graphics](https://github.com/jeyemhex/fortran-graphics): graphics library written in OpenGL, by Ed Higgins
 
+[fterm](https://github.com/jacobwilliams/fterm): terminal emulator library for Fortran programs, by Jacob Williams. It has
+a pseudo-terminal to run a shell or another interactive program, an xterm-compatible emulator that turns the program's output into a screen of character cells, and a Qt widget that shows the screen and sends the user's keys back, built on [qt-fortran](https://github.com/jacobwilliams/qt-fortran).
+
 [GINO](http://gino.co.uk/): high-end feature-rich API for creating complex 2D and 3D graphics and GUI applications. The GINO products are available for Fortran under Windows and Linux. (C)
 
 [gtk-fortran](https://github.com/vmagnin/gtk-fortran): cross-platform library to build Graphical User Interfaces (GUI), by Vincent Magnin et al. Gtk-fortran is a partial GTK / Fortran binding written in Fortran, thanks to the ISO_C_BINDING module for interoperability between C and Fortran.
