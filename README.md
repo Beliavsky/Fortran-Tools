@@ -366,6 +366,8 @@ and espadonne
 
 [gdb_fortran_tools](https://github.com/mankoff/gdb_fortran_tools): support more advanced gdb debugging of Fortran code: generic access to many basic numpy array operators: sum, min, max, log10, etc.; graphics: plot, imshow, scatter; save data: pickle, CSV, by Ken Mankoff and X-Neon
 
+[GridLock](https://github.com/bnorthern42/GridLock): high-performance graphical debugger for MPI, OpenMP, and HPC workloads on Linux, by Brad Northern. Built natively with C++23 and Qt6 (Wayland/X11) over GDB/MI and LLDB-DAP, featuring synchronized multi-rank stepping, deadlock detection, array plotting, and Slurm/Spack integration.
+
 [m_err2](https://github.com/mgoonde/m_err2): independent error-storing and reporting type, using the __FILE__ and __LINE__ macros of the C-preprocessor, by Miha Gunde
 
 [Seer](https://github.com/epasveer/seer): gui frontend to gdb for Linux, by Ernie Pasveer
