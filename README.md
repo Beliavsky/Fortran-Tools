@@ -649,6 +649,8 @@ ajayrm04 and Vijesh Shetty. It catches bugs that compilers silently accept but c
 
 [Codee](https://www.codee.com/): automatic code inspection platform specialized in performance for time-critical C/C++/Fortran applications (C). Training materials are [here](https://www.nersc.gov/users/training/events/codee-training-series-apr2023/).
 
+[FmaX](https://github.com/htymjun/FmaX): fypp-powered GPU device function generator to maximize performance with hardware-native FMA (fused multiply-add) optimization, by Jun Hatayama
+
 [fortran-acc-audit](https://github.com/gonos2k/fortran-acc-audit): static audit for OpenACC directive patterns, by gonos2k. Built for NWP and climate GPU porting efforts (WRF, CESM, MPAS, ICON, E3SM, IFS, KIM-meso, …) that share the column-sequential !$acc routine seq + !$acc parallel loop gang vector_length(N) idiom.
 
 [fortran-cuda-interfaces](https://github.com/SourceryTools/fortran-cuda-interfaces): interfaces to CUDA libraries for GCC/OpenACC, from Mentor/Siemens. Modules include cublas, cublas_v2, cublasxt, openacc_cublas, cufft.
