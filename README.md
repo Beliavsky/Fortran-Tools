@@ -988,6 +988,8 @@ ajayrm04 and Vijesh Shetty. It catches bugs that compilers silently accept but c
 [zfls](https://github.com/emanspeaks/zfls): Fortran language server written in Zig, by Randy Eckman. It is a native port of fortls, the Python Fortran language server, and speaks the same Language Server Protocol subset with the same command line options and configuration files.
 
 ### Translation from Fortran
+[ABI Level FORtran Cpp Equivalencer (ALForce)](https://github.com/LurkerPhD/ALForce): ABI-level Fortran-to-C++17 transpiler providing bidirectional binary compatibility for incremental modernization of Fortran 77–2008 codebases, by LurkerPhD. Unlike syntax-only translators that require an all-or-nothing rewrite, ALForce emits C++ object files that are bidirectionally binary-compatible with gfortran/ifort—allowing large industrial Fortran codebases to migrate file by file while preserving preprocessor `#ifdef` branches.
+
 [CFortranTranslator](https://github.com/CalvinNeo/CFortranTranslator): translator from Fortran to C++ that provides statement-wise translation to improve readability, by Calvin Neo and Michael Tesch
 
 [CodeRosetta](https://github.com/tehranixyz/CodeRosetta): encoder-decoder transformer model designed to translate code between C++ and CUDA, and Fortran and C++. An associated paper is [CodeRosetta: Pushing the Boundaries of Unsupervised Code Translation for Parallel Programming](https://arxiv.org/abs/2410.20527), by Ali TehraniJamsaz et al., NeurIPS 2024.
