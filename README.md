@@ -663,6 +663,8 @@ ajayrm04 and Vijesh Shetty. It catches bugs that compilers silently accept but c
 
 [hipfort](https://github.com/ROCmSoftwarePlatform/hipfort): Fortran Interface For GPU Kernel Libraries
 
+[HPC Environment, Ranks, Accounting, Logging, Devices (HERALD)](https://github.com/szaghi/HERALD): ranks and node topology, named timers reduced over the ranks, the memory budget of a rank, messages with the rank prefix, a fatal path that stops every rank, and the binding of ranks to devices, by Stefano Zaghi
+
 [Hybrid-Fortran](https://github.com/muellermichel/Hybrid-Fortran): directive-based extension for the Fortran language to support GPGPU. Its input is Fortran code with Hybrid Fortran extensions, and its output is CUDA Fortran or OpenMP Fortran code.
 
 [LLVM OpenMP Repairer (LLOR)](https://github.com/cs17resch01003/llor): tool that can repair data race errors in parallel programs written in C/C++ and Fortran using the OpenMP API. An associated paper is "LLOV: A Fast Static Data-Race Checker for OpenMP Programs", by Utpal Bora et al., <i>ACM Transactions on Architecture and Code Optimization</i>, and a video is [here](https://www.youtube.com/watch?v=kVD1wPY7Ows).
