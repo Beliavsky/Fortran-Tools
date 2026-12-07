@@ -342,6 +342,8 @@ and espadonne
 
 [playground](https://github.com/fortran-lang/playground): interactive Fortran playground in the browser, by Ashirwad Mishra et al. Its main purpose is for newcomers to easily get a taste for the language and learn the essentials of Fortran programming.
 
+[ps2-fortran](https://github.com/cabra-lat/ps2-fortran): bare-metal port of GNU libgfortran (GCC 15.2.0, `mips64r5900el-ps2-elf-gfortran`) targeting the Sony PlayStation 2 Emotion Engine (MIPS R5900 N32 ABI) and `ps2dev/ps2sdk`, verified end-to-end on real PlayStation 2 hardware over `ps2link`, by cabra.su
+
 [rfortran](https://github.com/beliavsky/rfortran): compiler and interpreter in Rust, using Cranelift, supporting parts of Fortran 2023, by Beliavsky and SirPigari
 
 [ROSE](https://github.com/rose-compiler/rose): compiler infrastructure to build source-to-source program transformation and analysis tools for large-scale C (C89 and C98), C++ (C++98 and C++11), UPC, Fortran (77/95/2003), OpenMP, Java, Python and PHP applications
