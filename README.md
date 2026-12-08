@@ -380,6 +380,8 @@ and espadonne
 
 [ups](https://github.com/sth/ups): source level C, C++ and Fortran debugger that runs under X11, by Mark Russell. Currently supported systems are FreeBSD and GNU/Linux on Intel x86 and Solaris on SPARC.
 
+[zure](https://github.com/tomohir0m/zure): TUI tool in Rust that builds and runs the same program with several compilers and optimization flags, detects drift in the numerical results, and pinpoints the file, the subroutine and the call number where the drift begins, by Tomohiro Miyamae
+
 ### Emacs Plugins
 [align-f90](https://github.com/jannisteunissen/align-f90): alignment support for Fortran 90 in Emacs, by jannisteunissen
 
