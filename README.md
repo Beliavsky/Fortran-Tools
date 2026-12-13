@@ -467,6 +467,8 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 
 [FF08Obfuscate](https://www.megms.com.au/ff08obfuscate.htm): command line tool for generating a superficially obfuscated variant of the source of a Fortran 2008 program, written in Fortran 2003 by IanH. It does this by modifying the identifiers in the program and rendering the code without any source comments.
 
+[ffcomp](https://github.com/earth-system-modeling/ffcomp): compares Fortran formatters (Codee, fprettify, fortitude) and formatting rules on the TEMPO microphysics sources, by Dom Heinzeller 
+
 [ffmt](https://github.com/sbryngelson/ffmt): fast, configurable formatter with support for Fypp, Doxygen, and OpenACC/OpenMP directives, written in Rust, by Spencer Bryngelson
 
 [fformat](https://github.com/jacobwilliams/fformat): formatter for free-form Fortran written in Fortran, by Jacob Williams.
