@@ -290,6 +290,8 @@ and espadonne
 
 [For2Wasm](https://github.com/YutingShang/For2Wasm): Fortran to WebAssembly Compiler, by Yuting Shang
 
+[fort370](https://github.com/brazilofmux/fort370): FORTRAN 77 compiler for MVS 3.8j, intended to run on MVS 3.8j itself and emit S/370 assembler for the system's own IFOX00 and IEWL, by Stephen Dennis
+
 [fortran-dev-image](https://github.com/kmturbulenz/fortran-dev-image): image contains recent versions of compilers, MPI and HDF5 libraries along with basic build tools (CMake, Ninja), by Håkon Strandenes. These images can then be used to compile Fortran applications that depend on MPI and HDF5.
 
 [fortran](https://github.com/go-embedded-fortran/fortran): Fortran implementation written in Go (CGO_ENABLED=0), embedded in Go programs and run in the browser through WebAssembly, by tannevaled
