@@ -590,6 +590,8 @@ ajayrm04 and Vijesh Shetty. It catches bugs that compilers silently accept but c
 
 [gfort2py](https://github.com/rjfarmer/gfort2py): library to allow calling Fortran code compiled with gfortran from Python 2.7 or Python 3, by Robert Farmer and Ondřej Čertík
 
+[glad-fortran](https://github.com/gadjalin/glad-fortran): Fortran OpenGL bindings generator extension for [glad2](https://github.com/Dav1dde/glad), a Vulkan/GL/GLES/EGL/GLX/WGL Loader-Generator, by Gaétan J.A.M. Jalin
+
 [gld-arrow-fortran](https://github.com/leo-gan/gld-arrow-fortran): Fortran numeric arrays over the Arrow C Data Interface, by Leonid Ganeline. The library fills and reads ArrowSchema and ArrowArray for contiguous little-endian numeric buffers. It does not link libarrow, and it does not read or write Arrow IPC files or streams.
 
 [h2m-Autofortran-Tool](https://github.com/Kaiveria/h2m-Autofortran-Tool): allow easy calls to C routines from Fortran programs, by Garnet Liu and Michelle Anderson. Given a header file in standard C, h2m will produce a Fortran module providing function interfaces which maintain interoperability with C. Features for which there are no Fortran equivalents will not be translated and warnings will be written to standard error.
