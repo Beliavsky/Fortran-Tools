@@ -65,6 +65,8 @@
 
 [f90tohtml](https://github.com/degeron/f90tohtml): Perl script to convert fortran source files into a hyperlinked web site
 
+[fdoc](https://github.com/jacobwilliams/fdoc): documentation generator for modern Fortran, by Jacob Williams. It reads the same project files and doc comments as [FORD](https://github.com/Fortran-FOSS-Programmers/ford), so it can take over from FORD on an existing project without changing the code, and it is much faster.
+
 [ford](https://github.com/Fortran-FOSS-Programmers/ford): Automatically generates FORtran Documentation from comments within the code, from Fortran-FOSS-Programmers
 
 [formal](https://github.com/szaghi/formal): generate beautiful API documentation websites for Fortran projects, by Stefano Zaghi. It bridges FORD (Fortran Documenter) and VitePress (Vue-powered static site generator) -- it parses Fortran `!<` doc comments and produces a complete, searchable, themed documentation site.
