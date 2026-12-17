@@ -52,6 +52,8 @@
 
 [fazang](https://github.com/yizhang-yiz/fazang): library for reverse-mode automatic differentiation, inspired by Stan/Math library, by Yi Zhang. Zoziha has [updated](https://github.com/zoziha/fazang) the project to work with gfortran and ifort.
 
+[fortad](https://github.com/lazy-fortran/fortad): source-transformation automatic differentiation (AD) written in Fortran: it reads a procedure and writes its derivative as standard Fortran, with no runtime library or compiler plug-in, by Christian Albert
+
 [OpenAD](https://github.com/Augertron/OpenAD): tool for automatic differentiation (AD) of numerical computer programs
 
 [Rapsodia](https://www.mcs.anl.gov/Rapsodia/): has a Python-based code generator that produces a C++ or Fortran library for the propagation of univariate Taylor polynomials for a given derivative order and number of directions, by Isabelle Charpentier and Jean Utke. The code generator relies on inlining and loop unrolling to aid subsequent compiler optimization.
