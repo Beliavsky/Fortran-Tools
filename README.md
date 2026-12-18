@@ -936,6 +936,8 @@ ajayrm04 and Vijesh Shetty. It catches bugs that compilers silently accept but c
 
 [Understand](https://scitools.com/): static analysis tool focused on source code comprehension, metrics, and standards testing, supporting standards through Fortran 2008 (C)
 
+[wrf-source-tools](https://github.com/adithyavemuri/wrf-source-tools): offline deterministic WRF Fortran source analysis, scheme call graphs, argument mapping, and implementation comparisons, in Python, by Adithya Vemuri
+
 ### Text Editors, Integrated Development Environments, and Plugins
 [atom-build-fpm](https://github.com/everythingfunctional/atom-build-fpm): plugin for running the Fortran Package Manager (fpm) from within Atom
 
