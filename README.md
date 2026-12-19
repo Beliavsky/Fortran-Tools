@@ -460,6 +460,8 @@ a pseudo-terminal to run a shell or another interactive program, an xterm-compat
 
 [gtk-fortran](https://github.com/vmagnin/gtk-fortran): cross-platform library to build Graphical User Interfaces (GUI), by Vincent Magnin et al. Gtk-fortran is a partial GTK / Fortran binding written in Fortran, thanks to the ISO_C_BINDING module for interoperability between C and Fortran.
 
+[kwxFortran](https://github.com/KeyWorksRW/kwxFortran): language bindings for wxWidgets via kwxFFI, enabling cross-platform GUI applications that render with native controls on Windows, macOS, and Linux, by Randalphwa. In addition to interface declarations mapping directly to the kwxFFI C function exports, it provides wrappers with automatic string conversion, type safety, and sensible defaults.
+
 [qt-fortran](https://github.com/jacobwilliams/qt-fortran): interface to Qt 6 that can build desktop GUI applications (windows, widgets, menus, dialogs and custom painting) entirely in Fortran, by Jacob Williams
 
 [Simdem](https://simfit.uk/simdem.html): [Simfit](https://simfit.uk/) package of open source codes, documentation and executables for demonstration programs designed to show programmers using NAGfor, Salford/Silverfrost FTN95, or other compilers, how to port Fortran programs into MS Windows
