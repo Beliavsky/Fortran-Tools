@@ -862,7 +862,7 @@ ajayrm04 and Vijesh Shetty. It catches bugs that compilers silently accept but c
 
 [flint](https://github.com/JonasToth/flint): Little linter for Fortran, with static analysis and formatting, by JonasToth
 
-[flint](https://github.com/marshallward/flint): aspires to be a Fortran parser, delinter, and analyser, by marshallward. For now, it is a Fortran tokenizer, with tools for parsing and automated documentation.
+[Flint](https://github.com/marshallward/flint): command-line tool for exploring and maintaining source code, written in Fortran, by Marshall Ward et al. One can use it to find where a name appears, see how a module is organized, review formatting changes, or generate reference pages from source comments.
 
 [flint](https://pypi.org/project/flinter/): source-code static analyzer and quality checker with multiple programming languages support. For fortran, it intends to follow the coding conventions mentioned in [OMS Documentation Wiki page](https://alm.engr.colostate.edu/cb/wiki/16983).
 
