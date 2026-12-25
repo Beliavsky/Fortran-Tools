@@ -746,6 +746,8 @@ ajayrm04 and Vijesh Shetty. It catches bugs that compilers silently accept but c
 
 [fplot](https://github.com/jchristopherson/fplot): provides a convenient interface for plotting with gnuplot, by jchristopherson
 
+[fplot.cli](https://github.com/davidpfister/fplot.cli): saves fplotlib figures as JSON, and draws them from the command line, by David Pfister
+
 [fplotlib](https://github.com/fortran-lang/fplotlib): pure Fortran plotting library with a pylab-style API, writing SVG, PNG, PDF and EPS, by Ondřej Čertík and José Alves. No external graphics library: the PNG rasterizer and its fonts are part of fplotlib.
 
 [giza](https://github.com/danieljprice/giza): 2D scientific plotting library built on cairo, by Daniel Price et al. Provides uniform output to pdf, ps, png and X-Windows. Written in C with no dependencies (other than cairo) as a direct replacement for PGPLOT.
