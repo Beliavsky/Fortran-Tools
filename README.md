@@ -679,6 +679,8 @@ ajayrm04 and Vijesh Shetty. It catches bugs that compilers silently accept but c
 
 [Codee](https://www.codee.com/): automatic code inspection platform specialized in performance for time-critical C/C++/Fortran applications (C). Training materials are [here](https://www.nersc.gov/users/training/events/codee-training-series-apr2023/).
 
+[dace-fortran](https://github.com/spcl/dace-fortran): lowers Fortran HPC kernels to optimisable Data Centric (DaCE) Stateful DataFlow Graphs (SDFGs); hands back a Fortran-callable shared library preserving the caller's original interface (SDFG drops in for the kernel it replaces), by Yakup Koray Budanaz et al.
+
 [FmaX](https://github.com/htymjun/FmaX): fypp-powered GPU device function generator to maximize performance with hardware-native FMA (fused multiply-add) optimization, by Jun Hatayama
 
 [ftask](https://github.com/jacobwilliams/ftask): library for running tasks asynchronously, by Jacob Williams. Tasks and the dependencies between them form a directed acyclic graph (DAG), and with OpenMP, a task starts as soon as all of its dependencies have finished and a thread is free, so independent branches of the graph run in parallel.
