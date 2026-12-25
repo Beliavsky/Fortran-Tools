@@ -371,6 +371,8 @@ and espadonne
 [xcc-project](https://github.com/JianpingZeng/xcc-project): C/C++/Fortran compiler collection written in Java, by JianpingZeng
 
 ### Compilers -- experimental
+[boreas](https://github.com/ryanromanov/boreas): small programming language with Fortran's look and stricter rules: every variable is declared, arrays are bounds-checked, and conditions must be logical, by Ryan Romanov. Programs are translated to C and built with the system's C compiler; the translator is written in Python. There is a tool to convert Fortran code to Boreas.
+
 [f77interpret](https://github.com/armandli/f77interpret):  Fortran 77 interpreter written in C++ supporting both legacy fixed-form column rules and a relaxed interpreter mode with no line-length limit, by Armand Li
 
 [forterp](https://github.com/nyxcraft/forterp): FORTRAN-66 / DEC FORTRAN-10 interpreter in Python, by Nicholas J. Kisseberth
