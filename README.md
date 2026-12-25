@@ -202,6 +202,8 @@
 
 [Fortran-HumanEval](https://github.com/GiuLeo01/Fortran-HumanEval): adaptation of the [HumanEval](https://github.com/GiuLeo01/Fortran-HumanEval) benchmark for evaluating Large Language Models on Fortran code generation tasks, by GiuLeo01
 
+[fortran-mcp](https://github.com/minhqdao/fortran-mcp): Local MCP server providing curated Fortran documentation for AI-assisted development, by Minh Dao. It supports lexical search (matching words), semantic search (matching meaning), and hybrid search (combining both), returning relevant passages with source attribution, version information, and links to the original documentation.
+
 [fortran-transpiler](https://github.com/specs-feup/fortran-transpiler): source-to-source compiler by João Bispo, based on the [LARA framework](https://github.com/specs-feup/lara-framework), inspired by [Clava](https://github.com/specs-feup/clava), a C/C++ source-to-source compiler
 
 [Groq-Fortran-agent](https://github.com/Beliavsky/Groq-Fortran-agent): Python script that uses [LLMs on Groq](https://console.groq.com/docs/models) to create Fortran programs, iterating with compiler error messages until they compile and run without error, by Beliavsky. Also [Gemini-Fortran-agent](https://github.com/Beliavsky/Gemini-Fortran-agent) and [OpenAI-Fortran-agent](https://github.com/Beliavsky/OpenAI-Fortran-agent).
