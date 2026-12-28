@@ -1097,6 +1097,8 @@ ajayrm04 and Vijesh Shetty. It catches bugs that compilers silently accept but c
 
 [loki](https://github.com/ecmwf-ifs/loki): tool to explore the possible use of source-to-source translation for ECMWF's Integrated Forecasting System (IFS) and associated Fortran software packages. Loki is based on compiler technology (visitor patterns and ASTs) and aims to provide an abstract, language-agnostic representation of a kernel, as well as a programmable (Pythonic) interface that allows developers to experiment with different kernel implementations and optimizations.
 
+[Verified Incremental Translator (VIT)](https://github.com/NatLabRockies/vit): moves a Fortran code base to C++ one function at a time, and checks each step against the original program's own behaviour, by Kevin G. Menear. For each function it captures the inputs and outputs of real calls during a run of the program, checks a C++ translation against them, and patches the verified C++ into the build in place of the Fortran body.
+
 [YAKL](https://github.com/mrnorman/YAKL): simple Kokkos-based C++ framework for performance portability and Fortran code porting, by Matt Norman et al.
 
 ### Translation to Fortran
