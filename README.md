@@ -201,6 +201,8 @@
 
 [fortbench](https://github.com/lazy-fortran/fortbench): reproducible benchmark for real Fortran coding work, by Christopher Albert. It checks whether an agent can repair twenty frozen issues from public Fortran projects, using deterministic build and acceptance commands rather than subjective pass labels.
 
+[fortedit-bench](https://github.com/lazy-fortran/fortedit-bench): benchmark of fill-in-the-middle language models, primarily open weight, for line completion in Fortran, C, Python and LaTeX, by Christopher Albert. Evaluates 1,500 completion tasks, including 300 in Fortran.
+
 [Fortran-HumanEval](https://github.com/GiuLeo01/Fortran-HumanEval): adaptation of the [HumanEval](https://github.com/GiuLeo01/Fortran-HumanEval) benchmark for evaluating Large Language Models on Fortran code generation tasks, by GiuLeo01
 
 [fortran-mcp](https://github.com/minhqdao/fortran-mcp): Local MCP server providing curated Fortran documentation for AI-assisted development, by Minh Dao. It supports lexical search (matching words), semantic search (matching meaning), and hybrid search (combining both), returning relevant passages with source attribution, version information, and links to the original documentation.
