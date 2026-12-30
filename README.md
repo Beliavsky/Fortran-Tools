@@ -1181,6 +1181,8 @@ ajayrm04 and Vijesh Shetty. It catches bugs that compilers silently accept but c
 
 [FortCompare](https://github.com/aijac0/fortran_regression_testing_tool): tool to mitigate the amount of behavior changed between two implementations of the same Fortran function or subroutine, by aijac0
 
+[fortest](https://github.com/yokotakohei/fortran-test-framework): unit testing framework with automatic test discovery, scalar and array assertions, expected failures, and testing of error stop, by Kohei Yokota. Uses Python to generate a test driver that can subsequently be built and run with fpm or CMake without Python.
+
 [fort_test](https://github.com/archermarx/fort_test): very lightweight testing framework that supports basic assertions and running of test sets, by Thomas Marks
 
 [fortran-testanything](https://github.com/dennisdjensen/fortran-testanything): test library supporting the Test Anything Protocol (TAP) inspired by Perl's Test::More module, by dennisdjensen
