@@ -6,8 +6,8 @@
 * [Command Line Parsing](#command-line-parsing)
 * [Compiler Testing](#compiler-testing)
 * [Compilers](#compilers)
-* [Compilers -- experimental](#compilers--experimental)
-* [Compilers -- online](#compilers--online)
+* [Compilers: experimental](#compilers-experimental)
+* [Compilers: online](#compilers-online)
 * [Debugging](#debugging)
 * [Emacs Plugins](#emacs-plugins)
 * [Fixed to Free Source Form Conversion](#fixed-to-free-source-form-conversion)
@@ -371,15 +371,14 @@ and espadonne
 
 [xcc-project](https://github.com/JianpingZeng/xcc-project): C/C++/Fortran compiler collection written in Java, by JianpingZeng
 
-### Compilers -- experimental
+### Compilers: experimental
 [boreas](https://github.com/ryanromanov/boreas): small programming language with Fortran's look and stricter rules: every variable is declared, arrays are bounds-checked, and conditions must be logical, by Ryan Romanov. Programs are translated to C and built with the system's C compiler; the translator is written in Python. There is a tool to convert Fortran code to Boreas.
 
 [f77interpret](https://github.com/armandli/f77interpret):  Fortran 77 interpreter written in C++ supporting both legacy fixed-form column rules and a relaxed interpreter mode with no line-length limit, by Armand Li
 
 [forterp](https://github.com/nyxcraft/forterp): FORTRAN-66 / DEC FORTRAN-10 interpreter in Python, by Nicholas J. Kisseberth
 
-### Compilers -- online
-
+### Compilers: online
 [Fortran Deck](https://github.com/Jayantadatta/fortran-deck): mobile-friendly online programming environment for learning numerical methods, with automatic exercise checking, hints, plotting, and explanations, by Jayanta Datta
 
 ### Debugging
