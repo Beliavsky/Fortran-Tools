@@ -289,6 +289,8 @@ and espadonne
 
 [Col6Forge](https://github.com/Kilnexus/Col6Forge): modern Fortran frontend and compiler driver written in Zig, by NeoZedAtlas. It parses legacy and free-form Fortran, emits LLVM IR, and leverages zig cc for seamless cross-platform compilation.
 
+[Enlightening Fortran (enfor)](https://github.com/f66blog/enlightening-fortran): fast-compiling, self-hosting compiler for a modern subset inspired by ELF90, by fortran66. It generates executables directly for Windows, Linux, macOS, MS-DOS and WebAssembly without an external assembler or linker, supports CPU and GPU parallelization of do concurrent loops, and implements experimental Fortran 2028 generics.
+
 [f18-llvm-project](https://github.com/flang-compiler/f18-llvm-project): fork of llvm/llvm-project for f18. In sync with f18-mlir and f18.
 
 [flang](https://github.com/flang-compiler/flang): flang (also known as "Classic Flang") is an out-of-tree Fortran compiler targeting LLVM. It is an open-sourced version of pgfortran, a commercial Fortran compiler from PGI/NVIDIA
